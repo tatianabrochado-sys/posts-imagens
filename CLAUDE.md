@@ -94,3 +94,4 @@ Toda vez que a Tatiana corrigir algo, no mesmo turno:
 | 26/11 | 5 posts publicados no mesmo minuto renderam pouco | Espalhar horários | não (agenda) |
 | 30/11 | Tocar no story não levava ao post | Faixa em todo story + adesivo de link | sim (story-faixa) |
 | 1/12 | Revisão com as dicas do Claude Code | Verificador obrigatório antes de "Para aprovar" | — |
+| 4/12 | Reflexão dos 47 segundos misturava atenção, fé, notícias e prazer | Uma Reflexão = uma ideia; anotações com vários temas viram vários posts | não (pauta) |
