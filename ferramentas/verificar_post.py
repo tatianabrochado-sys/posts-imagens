@@ -241,9 +241,9 @@ def check_x(fio):
 
 
 def check_linkedin(redes, cluster, post):
-    # Regra de 26/11: LinkedIn só para livros de liderança ou virtudes.
-    if redes.get('linkedin') and cluster != 'reflexao':
-        erro(f'Tem texto de LinkedIn num post de "{cluster}". LinkedIn só recebe livros de liderança ou virtudes (26/11)')
+    # Regra de 26/11: LinkedIn para livros de liderança ou virtudes; 6/12: também Contas e economia.
+    if redes.get('linkedin') and cluster not in ('reflexao', 'contas'):
+        erro(f'Tem texto de LinkedIn num post de "{cluster}". LinkedIn só recebe livros de liderança ou virtudes e Contas e economia (6/12)')
 
 
 def check_reel(redes):

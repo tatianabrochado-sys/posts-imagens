@@ -49,7 +49,7 @@ Critério central (Tatiana, 26/11): **ajudar as pessoas a conversarem por meio d
 - **Reel 1080x1920** feito das lâminas (`modelo/reel.py <pasta> <saida.mp4> 5 <cluster>`), sem música (ela escolhe no app).
 - **Textos das redes** no `<fonte>_redes.json`: `legenda` (com "Fontes:" e chamada), `threads` (até 500 caracteres),
   `x` (fio de 3 a 5 posts, até 280 cada, link e fontes só no último), `reel` (roteiro) e, só quando couber, `linkedin`.
-- **LinkedIn só recebe livros inspiradores sobre liderança ou virtudes** (26/11). Nada de notícia, política ou Sociedade.
+- **LinkedIn recebe livros inspiradores sobre liderança ou virtudes** (26/11) **e posts do cluster `contas` (Contas e economia)** (6/12). Nada de notícia política nem Sociedade.
 
 ## Onde ficam as coisas
 
@@ -94,3 +94,4 @@ Toda vez que a Tatiana corrigir algo, no mesmo turno:
 | 26/11 | 5 posts publicados no mesmo minuto renderam pouco | Espalhar horários | não (agenda) |
 | 30/11 | Tocar no story não levava ao post | Faixa em todo story + adesivo de link | sim (story-faixa) |
 | 1/12 | Revisão com as dicas do Claude Code | Verificador obrigatório antes de "Para aprovar" | — |
+| 6/12 | Tatiana pediu Contas e economia também no LinkedIn | LinkedIn: livros/virtudes + cluster contas | sim |
