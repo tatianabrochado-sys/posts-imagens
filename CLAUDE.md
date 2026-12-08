@@ -16,6 +16,7 @@ Critério central (Tatiana, 26/11): **ajudar as pessoas a conversarem por meio d
 
 - **3 posts por dia** (regra de 30/11), sendo **1 de Reflexão** (livros ou virtudes). Só o mais impactante.
   Pesam mais: posts pessoais, Reflexões, o que é útil no dia e boatos desmentidos. Notícia e economia só se de grande impacto.
+- **No máximo 1 post de cada tema (cluster) por dia** (8/12), salvo notícia bombástica. Ex.: nunca 2 Reflexões no mesmo dia; série de governança = 1 por dia.
 - **Assunto quente do dia passa na frente** da fila planejada e sai no mesmo dia.
 - **Notícia importante sai na véspera (antecipando) ou no dia, nunca depois** (8/11; o ENEM passou sem post).
 - Monitorar todo dia: agenda (Copom, IPCA, Caged, PIB, ENEM...), casos de outros países comparáveis ao Brasil,
@@ -95,3 +96,4 @@ Toda vez que a Tatiana corrigir algo, no mesmo turno:
 | 30/11 | Tocar no story não levava ao post | Faixa em todo story + adesivo de link | sim (story-faixa) |
 | 1/12 | Revisão com as dicas do Claude Code | Verificador obrigatório antes de "Para aprovar" | — |
 | 6/12 | Tatiana pediu posts de governança também no LinkedIn | LinkedIn: livros/virtudes + governança corporativa (Contas e economia NÃO) | sim (palavra governança) |
+| 8/12 | Dias com 2 ou 3 Reflexões | No máximo 1 post de cada tema por dia, salvo notícia bombástica | não (agenda) |
