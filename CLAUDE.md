@@ -95,3 +95,4 @@ Toda vez que a Tatiana corrigir algo, no mesmo turno:
 | 30/11 | Tocar no story não levava ao post | Faixa em todo story + adesivo de link | sim (story-faixa) |
 | 1/12 | Revisão com as dicas do Claude Code | Verificador obrigatório antes de "Para aprovar" | — |
 | 6/12 | Tatiana pediu posts de governança também no LinkedIn | LinkedIn: livros/virtudes + governança corporativa (Contas e economia NÃO) | sim (palavra governança) |
+| 8/12 | Título da capa do telescópio ("a luz saiu de lá antes de a escrita existir") difícil de entender | Título de capa = número + frase direta, que se entende numa leitura; a curiosidade vai no subtítulo | não (julgamento) |
