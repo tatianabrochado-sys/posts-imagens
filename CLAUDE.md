@@ -45,6 +45,7 @@ Critério central (Tatiana, 26/11): **ajudar as pessoas a conversarem por meio d
   | `sociedade` | Sociedade | marrom #5A1F17 | coral #F5A48F |
   | `reflexao` | Reflexões (livros, virtudes) | roxo #2B2145 | lilás #CDB7F2 |
 
+- **Fotos (9/12):** capa, story e pelo menos 1 lâmina com foto real de uso livre e crédito, moldura na cor do cluster (`modelo/photo.js`).
 - **Story 1080x1920** na cor do cluster + versão `story-faixa.jpg` com a faixa "Post completo no meu perfil" (30/11).
 - **Reel 1080x1920** feito das lâminas (`modelo/reel.py <pasta> <saida.mp4> 5 <cluster>`), sem música (ela escolhe no app).
 - **Textos das redes** no `<fonte>_redes.json`: `legenda` (com "Fontes:" e chamada), `threads` (até 500 caracteres),
@@ -96,4 +97,4 @@ Toda vez que a Tatiana corrigir algo, no mesmo turno:
 | 1/12 | Revisão com as dicas do Claude Code | Verificador obrigatório antes de "Para aprovar" | — |
 | 6/12 | Tatiana pediu posts de governança também no LinkedIn | LinkedIn: livros/virtudes + governança corporativa (Contas e economia NÃO) | sim (palavra governança) |
 | 8/12 | Título da capa do telescópio ("a luz saiu de lá antes de a escrita existir") difícil de entender | Título de capa = número + frase direta, que se entende numa leitura; a curiosidade vai no subtítulo | não (julgamento) |
-| 9/12 | Post do telescópio só com texto; ela quis as fotos das estrelas | Post sobre algo visual (espaço, natureza, obra): foto real e de uso livre como protagonista, texto curto (`modelo/photo.js`) | não (julgamento) |
+| 9/12 | Post do telescópio só com texto; depois: "colocar fotos nos posts, chama mais atenção" | TODO post leva foto real e de uso livre (NASA, Unsplash, Wikimedia) com crédito: no mínimo capa, story e 1 lâmina de dentro; em post visual (espaço, natureza) a foto é protagonista e o texto é curto. Moldura na cor do cluster. Gerador `modelo/photo.js` (spec por post em `<pasta>/fotos/spec.json`) | não (julgamento) |
