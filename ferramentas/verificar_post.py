@@ -250,9 +250,9 @@ def check_linkedin(redes, cluster, post):
 def check_fotos(fonte, pastas):
     # Regra de 9/12: todo post leva fotos reais (uso livre), com crédito na lâmina.
     txt = open(fonte, encoding='utf-8').read() if os.path.exists(fonte) else ''
-    tem = 'photo.js' in txt or any(os.path.isdir(os.path.join(p, 'fotos')) for p in pastas)
+    tem = 'photo.js' in txt or any(os.path.isdir(os.path.join(p, d)) for p in pastas for d in ('fotos', 'desenho'))
     if not tem:
-        aviso('Post sem fotos reais (regra de 9/12): use modelo/photo.js e guarde as fotos em <pasta>/fotos/, com crédito na lâmina')
+        aviso('Post sem imagem (regra de 9/12): foto real com crédito (modelo/photo.js, pasta fotos/) ou, em Reflexão, desenho minimalista (modelo/capa_desenho.js, pasta desenho/)')
 
 
 def check_reel(redes):
