@@ -247,6 +247,14 @@ def check_linkedin(redes, cluster, post):
         erro(f'Tem texto de LinkedIn num post de "{cluster}". LinkedIn só recebe livros de liderança ou virtudes e posts de governança corporativa (6/12)')
 
 
+def check_fotos(fonte, pastas):
+    # Regra de 9/12: todo post leva fotos reais (uso livre), com crédito na lâmina.
+    txt = open(fonte, encoding='utf-8').read() if os.path.exists(fonte) else ''
+    tem = 'photo.js' in txt or any(os.path.isdir(os.path.join(p, 'fotos')) for p in pastas)
+    if not tem:
+        aviso('Post sem fotos reais (regra de 9/12): use modelo/photo.js e guarde as fotos em <pasta>/fotos/, com crédito na lâmina')
+
+
 def check_reel(redes):
     r = redes.get('reel')
     if not r:
@@ -351,6 +359,7 @@ def main():
     check_x(redes.get('x'))
     check_linkedin(redes, cluster, post)
     check_reel(redes)
+    check_fotos(a.fonte, pastas)
     slides_txt = texto_slides(post) if post else ''
     textos = [slides_txt, redes.get('legenda', ''), redes.get('threads', ''),
               ' '.join(redes.get('x') or []) if isinstance(redes.get('x'), list) else (redes.get('x') or ''),

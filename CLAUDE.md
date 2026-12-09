@@ -46,6 +46,9 @@ Critério central (Tatiana, 26/11): **ajudar as pessoas a conversarem por meio d
   | `sociedade` | Sociedade | marrom #5A1F17 | coral #F5A48F |
   | `reflexao` | Reflexões (livros, virtudes) | roxo #2B2145 | lilás #CDB7F2 |
 
+- **Fotos reais nas lâminas** (9/12, "chamam mais atenção"): capa e lâminas com foto em destaque e menos texto, crédito da imagem na própria lâmina.
+  Só imagens de uso livre (domínio público, governo, NASA/ESA, Wikimedia Commons com licença livre, Unsplash/Pexels) ou do próprio perfil; nunca foto de banco pago ou de veículo de imprensa.
+  Gerador: `modelo/photo.js <spec.json> <pasta>` (exemplo em `2026-12-08_telescopio-roman/fotos/spec.json`; as cores estão fixas em Sociedade, ajuste para o cluster do post).
 - **Story 1080x1920** na cor do cluster + versão `story-faixa.jpg` com a faixa "Post completo no meu perfil" (30/11).
 - **Reel 1080x1920** feito das lâminas (`modelo/reel.py <pasta> <saida.mp4> 5 <cluster>`), sem música (ela escolhe no app).
 - **Textos das redes** no `<fonte>_redes.json`: `legenda` (com "Fontes:" e chamada), `threads` (até 500 caracteres),
@@ -97,3 +100,4 @@ Toda vez que a Tatiana corrigir algo, no mesmo turno:
 | 1/12 | Revisão com as dicas do Claude Code | Verificador obrigatório antes de "Para aprovar" | — |
 | 6/12 | Tatiana pediu posts de governança também no LinkedIn | LinkedIn: livros/virtudes + governança corporativa (Contas e economia NÃO) | sim (palavra governança) |
 | 8/12 | Dias com 2 ou 3 Reflexões | No máximo 1 post de cada tema por dia, salvo notícia bombástica | não (agenda) |
+| 9/12 | Posts só com texto chamam pouca atenção | Fotos reais (uso livre) nas lâminas, com crédito, menos texto | aviso (pasta fotos/ ou photo.js) |
