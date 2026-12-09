@@ -19,6 +19,7 @@ Critério central (Tatiana, 26/11): **ajudar as pessoas a conversarem por meio d
 - **No máximo 1 post de cada tema (cluster) por dia** (8/12), salvo notícia bombástica. Ex.: nunca 2 Reflexões no mesmo dia; série de governança = 1 por dia.
 - **Assunto quente do dia passa na frente** da fila planejada e sai no mesmo dia.
 - **Notícia importante sai na véspera (antecipando) ou no dia, nunca depois** (8/11; o ENEM passou sem post).
+- **Significado do dia** (9/12): olhar 7 dias à frente as datas da ONU, as datas nacionais e os aniversários de fatos marcantes; quando valer, post na véspera ou no dia, com dados que ajudem a refletir.
 - Monitorar todo dia: agenda (Copom, IPCA, Caged, PIB, ENEM...), casos de outros países comparáveis ao Brasil,
   eleições lá fora, gastos públicos polêmicos, custo de promessas eleitorais e notícias grandes do mundo.
 - Toda pesquisa que a Tatiana pede vira post (carrossel + story + reel), sem perguntar (11/11).
@@ -104,3 +105,4 @@ Toda vez que a Tatiana corrigir algo, no mesmo turno:
 | 6/12 | Tatiana pediu posts de governança também no LinkedIn | LinkedIn: livros/virtudes + governança corporativa (Contas e economia NÃO) | sim (palavra governança) |
 | 8/12 | Dias com 2 ou 3 Reflexões | No máximo 1 post de cada tema por dia, salvo notícia bombástica | não (agenda) |
 | 9/12 | Posts só com texto chamam pouca atenção | Fotos reais (uso livre) nas lâminas, com crédito, menos texto; Reflexões com desenho minimalista | aviso (pasta fotos/ ou desenho/) |
+| 9/12 | Dia contra a Corrupção passou sem post | Olhar o significado do dia (datas da ONU, datas nacionais, aniversários de fatos marcantes) com 7 dias de antecedência e fazer o post na véspera ou no dia, com dados para refletir | não (pauta) |
