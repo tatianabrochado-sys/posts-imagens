@@ -106,3 +106,4 @@ Toda vez que a Tatiana corrigir algo, no mesmo turno:
 | 8/12 | Dias com 2 ou 3 Reflexões | No máximo 1 post de cada tema por dia, salvo notícia bombástica | não (agenda) |
 | 9/12 | Posts só com texto chamam pouca atenção | Fotos reais (uso livre) nas lâminas, com crédito, menos texto; Reflexões com desenho minimalista | aviso (pasta fotos/ ou desenho/) |
 | 9/12 | Dia contra a Corrupção passou sem post | Olhar o significado do dia (datas da ONU, datas nacionais, aniversários de fatos marcantes) com 7 dias de antecedência e fazer o post na véspera ou no dia, com dados para refletir | não (pauta) |
+| 24/12 | Título "O 6º trabalho do CEO" (governança 9) não se explicava sem a parte 8 | Título de lâmina se entende sozinho: não depender de post anterior da série; a referência vai numa linha abaixo | não |
